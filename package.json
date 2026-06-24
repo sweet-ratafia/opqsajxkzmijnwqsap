@@ -8,7 +8,7 @@
     "eslint": "9.1.0"
   },
   "scripts": {
-    "preinstall": "echo \"hey\" && exit 0"
+    "preinstall": "echo \"PR From dependabot\" && exit 0"
   }
 }
 
